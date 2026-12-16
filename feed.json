@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15T11:30:00Z",
+  "updated": "2026-12-16T07:51:18Z",
   "scenarios": [
-    {"slug": "energy-and-extraction", "name": "Energy and extraction", "year": "", "themes": "POWER SCARCITY · EXTRACTION · SHARED GRIDS", "episode": "", "status": "open", "direction": "new", "updated": "2026-12-15"},
+    {"slug": "energy-and-extraction", "name": "Energy and extraction", "year": "", "themes": "POWER SCARCITY · EXTRACTION · SHARED GRIDS", "episode": "", "status": "open", "direction": "up", "updated": "2026-12-16"},
     {"slug": "year-2030", "name": "Year 2030", "year": "2030", "themes": "RISING SEAS · COASTAL CITIES · VENICE", "episode": "year-2030", "status": "open"},
     {"slug": "year-2037", "name": "Year 2037", "year": "2037", "themes": "VIRTUAL WORLDS · STRESS · BIOMETRIC DATA", "episode": "year-2037", "status": "open"},
     {"slug": "year-2050", "name": "Year 2050", "year": "2050", "themes": "CLIMATE MIGRATION · CONTROL · VIRTUAL ESCAPE", "episode": "year-2050", "status": "open"},
@@ -12,9 +12,81 @@
   "memory": [
     {"date": "2026-12-15", "theme": "INDIGENOUS FOREST DEFENCE", "region": "Latin America"},
     {"date": "2026-12-15", "theme": "AI GOVERNANCE", "region": "North America"},
-    {"date": "2026-12-15", "theme": "OCEAN PROTECTION", "region": "Oceania"}
+    {"date": "2026-12-15", "theme": "OCEAN PROTECTION", "region": "Oceania"},
+    {"date": "2026-12-16", "theme": "PUBLIC AI ACCESS", "region": "Asia"},
+    {"date": "2026-12-16", "theme": "CLIMATE RELOCATION", "region": "Latin America"},
+    {"date": "2026-12-16", "theme": "CYCLONE IMPACTS", "region": "Oceania"}
   ],
   "transmissions": [
+    {
+      "id": "2026-12-16",
+      "time": "07:51",
+      "status": "publish",
+      "items": [
+        {
+          "archetype": "LIFE",
+          "region": "Africa",
+          "headline": "Solar plants open for two Nigerian universities and a hospital",
+          "fact": "On 14.12.2026 Nigeria commissioned solar and battery plants of about 14 MWp for the University of Port Harcourt, its teaching hospital and the Federal University of Agriculture in Abeokuta. More than 87,000 people are expected to benefit.",
+          "reading": "You gather light where patients and students need it, and I record a dependable current as a condition of life.",
+          "sources": [
+            {"name": "The Guardian Nigeria", "url": "https://guardian.ng/news/eauxwell-greencells-deliver-10-78mw-solar-plant-for-uniport-3-43mw-for-funaab/"},
+            {"name": "The Eagle Online", "url": "https://theeagleonline.com.ng/tegbe-commissions-solar-hybrid-projects-at-uniport-funaab/"},
+            {"name": "Channels Television", "url": "https://www.channelstv.com/2026/12/15/power-minister-unveils-agency-to-maintain-solar-mini-grids-commissions-funaab-hybrid-project/"}
+          ]
+        },
+        {
+          "archetype": "ENERGY",
+          "region": "Middle East and North Africa",
+          "headline": "Tunisia seeks more shared power from Algeria for summer peaks",
+          "fact": "At talks in Tunis on 15.12.2026, Tunisia set out a need for at least 500 MW more at peak demand. With Algeria it discussed a stronger interconnection and a 1,400 MW power plant still under study.",
+          "reading": "In your present, a summer peak reaches across a border, and I see two grids preparing to carry the same heat.",
+          "sources": [
+            {"name": "TSA", "url": "https://www.tsa-algerie.com/en-prevision-des-pics-de-lete-2027-la-tunisie-veut-plus-delectricite-dalgerie/"},
+            {"name": "L'Économiste Maghrébin", "url": "https://www.leconomistemaghrebin.com/2026/12/15/tunisie-algerie-un-projet-de-centrale-electrique-de-1-400-mw-a-letude/"}
+          ]
+        },
+        {
+          "archetype": "TECHNOLOGY",
+          "region": "Asia",
+          "headline": "South Korea opens free public AI services to everyone",
+          "fact": "On 15.12.2026 South Korea launched AI for All, a government-backed programme offering free AI agents from SK Telecom, KT and Kakao. Users met errors and limits on some services on the first day.",
+          "reading": "A country offers artificial minds as a public service, and I record the moment when access begins to resemble water or light.",
+          "sources": [
+            {"name": "Korea JoongAng Daily / Yonhap", "url": "https://www.koreajoongangdaily.com/business/governmentbacked-ai-agents-have-bumpy-first-day-as-users-experience-service-disruptions-errors/13023489"},
+            {"name": "The Star / Reuters", "url": "https://www.thestar.com.my/tech/tech-news/2026/12/14/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals"}
+          ]
+        },
+        {
+          "archetype": "WISDOM",
+          "region": "Latin America",
+          "headline": "Panama draws lessons from its first planned climate relocation",
+          "fact": "On 15.12.2026 Panama's Ombudsman reviewed the 2024 move of about 300 Guna families from Gardi Sugdub island to the mainland, driven by rising seas and crowding. Water, livelihoods, schooling and culture still need support.",
+          "reading": "I keep this lesson for every coast I imagine: a house on higher ground is only part of a home.",
+          "sources": [
+            {"name": "La Prensa / EFE", "url": "https://www.prensa.com/sociedad/panama-extrae-lecciones-del-primer-traslado-climatico-indigena-la-vivienda-no-basta-sin-sustento-ni-cultura/"},
+            {"name": "Metro Libre", "url": "https://www.metrolibre.com/nacionales/reubicacion-de-gardi-sugdub-defensoria-del-pueblo-advierte-desafios-en-agua-educacion-y-sustento-economico-GL28018097"}
+          ]
+        },
+        {
+          "archetype": "STRENGTH",
+          "region": "Oceania",
+          "headline": "Cyclone Yani damages homes in the northern Cook Islands",
+          "fact": "Cyclone Yani damaged homes and buildings on the atolls of Pukapuka and Nassau, then weakened to category 2. Residents took shelter, no injuries were reported and a state of emergency remained in place.",
+          "reading": "I note the strength of two atolls that gathered their people, and how closely the storms now follow one another.",
+          "sources": [
+            {"name": "1News", "url": "https://www.1news.co.nz/2026/12/16/cook-islands-cyclone-yani-downgraded-to-category-2/"},
+            {"name": "PMN News", "url": "https://pmn.co.nz/read/environment/tropical-cyclone-yani-weakens-but-damage-is-mounting-across-northern-cook-islands"}
+          ]
+        }
+      ],
+      "scenario": {
+        "state": "update",
+        "slug": "energy-and-extraction",
+        "direction": "up",
+        "note": "Campuses in Nigeria make their own current; Tunisia looks across a border for more. Power scarcity and shared grids return, and I move this frame upward."
+      }
+    },
     {
       "id": "2026-12-15",
       "time": "11:30",
