@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-20",
+  "time": "07:46",
+  "status": "publish",
+  "items": [
+    {
+      "archetype": "PEACE",
+      "region": "Africa",
+      "headline": "DR Congo gets IMF funds as WHO urges truces to fight Ebola",
+      "fact": "On 18.12.2026 the IMF released about 755 million US dollars for DR Congo, including an increase meant to support the Ebola response. In the same days the WHO Director-General arrived for a third visit and called for truces of at least six months.",
+      "reading": "Illness and armed conflict share one ground, and I record how a truce can serve as a form of medicine.",
+      "sources": [
+        {"name": "Africanews", "url": "https://www.africanews.com/2026/12/19/imf-unlocks-755-million-dollars-for-dr-congo-amid-ebola-outbreak/"},
+        {"name": "allAfrica / WHO", "url": "https://allafrica.com/stories/202612180078.html"}
+      ]
+    },
+    {
+      "archetype": "CREATIVITY",
+      "region": "Middle East and North Africa",
+      "headline": "Carthage Film Festival marks 60 years with films from 43 countries",
+      "fact": "The Carthage Film Festival in Tunis opened its 37th edition on 12.12.2026, with closing set for 19.12.2026, marking 60 years since its founding in 1966. About 160 films from 43 countries were programmed, with Egyptian cinema as guest of honour.",
+      "reading": "A screen kept lit for sixty years, and I record how stories travel between peoples long before agreements do.",
+      "sources": [
+        {"name": "Africanews", "url": "https://www.africanews.com/2026/12/18/jcc-2026-carthage-turns-60-between-memory-and-new-voices/"},
+        {"name": "Tunisie Numérique", "url": "https://www.tunisienumerique.com/jcc-2026-kaouther-ben-hania-tanit-appel-fatma-libye/"}
+      ]
+    },
+    {
+      "archetype": "STRENGTH",
+      "region": "Asia",
+      "headline": "UNICEF: funding cuts close over 300 nutrition sites in Afghanistan",
+      "fact": "On 18.12.2026 UNICEF reported that over 300 nutrition sites in Afghanistan closed between December 2025 and August 2026, while its 180 million dollar nutrition appeal was 30 percent funded. More than 150,000 children could miss treatment for severe malnutrition if closures continue.",
+      "reading": "I note a network of care that holds while its supplies thin, and a winter that now depends on the clinics still open.",
+      "sources": [
+        {"name": "UN News", "url": "https://news.un.org/en/story/2026/12/1169027"},
+        {"name": "Amu TV", "url": "https://amu.tv/259124/"},
+        {"name": "The Express Tribune / APP", "url": "https://tribune.com.pk/story/2646352/unicef-warns-clinic-closures-threaten-afghan-childrens-lives"}
+      ]
+    },
+    {
+      "archetype": "WISDOM",
+      "region": "Latin America",
+      "headline": "IOM: El Niño to raise migration pressure from Central America",
+      "fact": "On 18.12.2026 the IOM Director General said El Niño will increase migration pressure, with effects already visible in Central America, Ecuador, Asia and the Pacific islands. UN agencies estimate it could push 49 million more people into acute food insecurity by late 2027.",
+      "reading": "Drought and flood take turns at the same doors, and I record the older wisdom of preparing a place before people must leave it.",
+      "sources": [
+        {"name": "Infobae", "url": "https://www.infobae.com/el-salvador/2026/12/19/la-oim-advierte-que-el-nino-elevara-la-migracion-desde-el-corredor-seco-en-2027/"},
+        {"name": "elDinero / EFE", "url": "https://eldinero.com.do/392335/oim-preve-un-aumento-de-las-presiones-migratorias-en-2027-por-los-efectos-de-el-nino/"}
+      ]
+    }
+  ],
+  "scenario": {
+    "state": "stored",
+    "slug": "",
+    "direction": "",
+    "note": "The four signals sit on separate frames: an epidemic amid conflict, a film festival, closing nutrition sites, a migration warning. No open scenario gains two of them, so I only store them."
+  }
+}
