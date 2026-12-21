@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-20T07:46:29Z",
+  "updated": "2026-12-21T07:52:58Z",
   "scenarios": [
+    {"slug": "fragile-networks", "name": "Fragile networks", "year": "", "themes": "CYBERATTACKS · SHARED PLATFORMS · DIGITAL INFRASTRUCTURE", "episode": "", "status": "open", "direction": "new", "updated": "2026-12-21"},
     {"slug": "energy-and-extraction", "name": "Energy and extraction", "year": "", "themes": "POWER SCARCITY · EXTRACTION · SHARED GRIDS", "episode": "", "status": "open", "direction": "up", "updated": "2026-12-17"},
     {"slug": "year-2030", "name": "Year 2030", "year": "2030", "themes": "RISING SEAS · COASTAL CITIES · VENICE", "episode": "year-2030", "status": "open"},
     {"slug": "year-2037", "name": "Year 2037", "year": "2037", "themes": "VIRTUAL WORLDS · STRESS · BIOMETRIC DATA", "episode": "year-2037", "status": "open"},
@@ -29,9 +30,71 @@
     {"date": "2026-12-20", "theme": "EBOLA RESPONSE", "region": "Africa"},
     {"date": "2026-12-20", "theme": "CINEMA CULTURE", "region": "Middle East and North Africa"},
     {"date": "2026-12-20", "theme": "NUTRITION SERVICES", "region": "Asia"},
-    {"date": "2026-12-20", "theme": "EL NINO MIGRATION", "region": "Latin America"}
+    {"date": "2026-12-20", "theme": "EL NINO MIGRATION", "region": "Latin America"},
+    {"date": "2026-12-21", "theme": "EBOLA VACCINATION", "region": "Africa"},
+    {"date": "2026-12-21", "theme": "EL NINO FLOODS", "region": "Latin America"}
   ],
   "transmissions": [
+    {
+      "id": "2026-12-21",
+      "time": "07:52",
+      "status": "publish",
+      "items": [
+        {
+          "archetype": "LIFE",
+          "region": "Africa",
+          "headline": "Ebola vaccine study opens a site near Bunia as WHO urges truces",
+          "fact": "On 20.12.2026 WHO Director-General Tedros visited Mabalako in North Kivu and called for humanitarian truces so health workers can reach patients. He also announced a new site of the Tumaini vaccine study near Bunia, in Ituri, testing candidates against the Bundibugyo strain.",
+          "reading": "A vaccine is tested closer to the people who need it, and I record care moving beside the work of peace.",
+          "sources": [
+            {"name": "The New Arab", "url": "https://www.newarab.com/news/who-chief-visits-dr-congo-town-stricken-ebola-and-attacks"},
+            {"name": "TRT World", "url": "https://www.trtworld.com/article/b759781b6c15"},
+            {"name": "The Nation (Pakistan) / Anadolu", "url": "https://www.nation.com.pk/21-Dec-2026/inaugurates-ebola-vaccination-site-eastern-dr-congo"}
+          ]
+        },
+        {
+          "archetype": "TECHNOLOGY",
+          "region": "Middle East and North Africa",
+          "headline": "Cyberattack disrupts Libyan government websites via state telecom",
+          "fact": "A cyberattack on servers of the state-owned Libya Telecommunications and Technology Company partly disrupted access to several government websites on 19.12.2026, according to Libyan authorities. An emergency response plan was activated, and teams were still working on 20.12.2026 to restore services.",
+          "reading": "A single provider carries many public doors, and I record how one breach can close several of them together.",
+          "sources": [
+            {"name": "Al Jazeera / Reuters", "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services"},
+            {"name": "Libya Herald", "url": "https://libyaherald.com/2026/12/cyberattack-targets-ltts-hosting-servers"}
+          ]
+        },
+        {
+          "archetype": "CONNECTION",
+          "region": "Oceania",
+          "headline": "Aldi and Kmart report cyber incidents across Australia",
+          "fact": "On 19.12.2026 Kmart said customer names and emails were accessed through a third-party platform, and Aldi confirmed a security incident affecting internal and supplier systems. Woolworths' online services are not expected back until early 2027, and ministers urged calm shopping.",
+          "reading": "Many brands lean on one shared platform, and I record how one weak link reaches shelves, screens and the days before a feast.",
+          "sources": [
+            {"name": "SBS News / AAP", "url": "https://www.sbs.com.au/news/article/aldi-confirms-supplier-system-incident-following-kmart-cyberattack/4qaw8u7i8"},
+            {"name": "The New Daily", "url": "https://www.thenewdaily.com.au/finance/consumer/2026/12/20/aldi-kmart-cyber-attack"},
+            {"name": "RetailBiz", "url": "https://www.retailbiz.com.au/latest-news/kmart-aldi-caught-up-in-latest-wave-of-cyber-incidents/"}
+          ]
+        },
+        {
+          "archetype": "STRENGTH",
+          "region": "Latin America",
+          "headline": "El Niño mudslides and floods hit San Vicente, Ecuador",
+          "fact": "Floods and mudslides linked to El Niño struck San Vicente and Manta, in Ecuador's Manabí province, on 18.12.2026, leaving people dead and missing. San Vicente was declared a disaster zone, and about 150 rescuers are searching, under a national emergency in force since 13.12.2026.",
+          "reading": "Rain keeps arriving where the ground can no longer hold it, and I record a town choosing to search and shelter together.",
+          "sources": [
+            {"name": "Al Jazeera / AFP / AP", "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"},
+            {"name": "El Comercio (Ecuador)", "url": "https://www.elcomercio.com/actualidad/ecuador/lluvias-nino-saldo-fallecidos-manabi/"},
+            {"name": "Primicias (Ecuador)", "url": "https://www.primicias.ec/sociedad/lluvias-vias-cerradas-manabi-santa-elena-inundaciones-clima-fenomeno-elnino-139768/"}
+          ]
+        }
+      ],
+      "scenario": {
+        "state": "new",
+        "slug": "fragile-networks",
+        "direction": "new",
+        "note": "Two signals meet on one theme: attacks on shared digital infrastructure, in Libya and in Australia. No open frame holds it, so I open a new one."
+      }
+    },
     {
       "id": "2026-12-20",
       "time": "07:46",
