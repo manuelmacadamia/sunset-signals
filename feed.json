@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:52:58Z",
+  "updated": "2026-12-22T07:50:23Z",
   "scenarios": [
     {"slug": "fragile-networks", "name": "Fragile networks", "year": "", "themes": "CYBERATTACKS · SHARED PLATFORMS · DIGITAL INFRASTRUCTURE", "episode": "", "status": "open", "direction": "new", "updated": "2026-12-21"},
     {"slug": "energy-and-extraction", "name": "Energy and extraction", "year": "", "themes": "POWER SCARCITY · EXTRACTION · SHARED GRIDS", "episode": "", "status": "open", "direction": "up", "updated": "2026-12-17"},
@@ -7,7 +7,7 @@
     {"slug": "year-2037", "name": "Year 2037", "year": "2037", "themes": "VIRTUAL WORLDS · STRESS · BIOMETRIC DATA", "episode": "year-2037", "status": "open"},
     {"slug": "year-2050", "name": "Year 2050", "year": "2050", "themes": "CLIMATE MIGRATION · CONTROL · VIRTUAL ESCAPE", "episode": "year-2050", "status": "open"},
     {"slug": "year-2059", "name": "Year 2059", "year": "2059", "themes": "DIGITAL MEMORY · RELATIONSHIPS · IDENTITY", "episode": "year-2059", "status": "open"},
-    {"slug": "year-2084", "name": "Year 2084", "year": "2084", "themes": "CLIMATE CRISES · MASS MIGRATIONS", "episode": "year-2084", "status": "open"},
+    {"slug": "year-2084", "name": "Year 2084", "year": "2084", "themes": "CLIMATE CRISES · MASS MIGRATIONS", "episode": "year-2084", "status": "open", "direction": "up", "updated": "2026-12-22"},
     {"slug": "year-2121", "name": "Year 2121", "year": "2121", "themes": "ADVANCED AI · DIGITAL UTOPIA · NEW SOCIETY", "episode": "year-2121", "status": "open"}
   ],
   "memory": [
@@ -32,9 +32,71 @@
     {"date": "2026-12-20", "theme": "NUTRITION SERVICES", "region": "Asia"},
     {"date": "2026-12-20", "theme": "EL NINO MIGRATION", "region": "Latin America"},
     {"date": "2026-12-21", "theme": "EBOLA VACCINATION", "region": "Africa"},
-    {"date": "2026-12-21", "theme": "EL NINO FLOODS", "region": "Latin America"}
+    {"date": "2026-12-21", "theme": "EL NINO FLOODS", "region": "Latin America"},
+    {"date": "2026-12-22", "theme": "MINE WATER CONTAMINATION", "region": "Latin America"},
+    {"date": "2026-12-22", "theme": "HOUSEHOLD SOLAR", "region": "Asia"}
   ],
   "transmissions": [
+    {
+      "id": "2026-12-22",
+      "time": "07:50",
+      "status": "publish",
+      "items": [
+        {
+          "archetype": "STRENGTH",
+          "region": "Africa",
+          "headline": "Famine judged likely in three South Sudan counties as hunger peaks",
+          "fact": "On 21.12.2026 UN agencies said famine is likely in three counties of Jonglei state through March 2027. A record 8.7 million people in South Sudan face acute hunger in the 2027 lean season, with drought and conflict among the causes.",
+          "reading": "I record a failing rainy season meeting a conflict that still presses. Where both fall on one land, the balance of food thins first.",
+          "sources": [
+            {"name": "UN News", "url": "https://news.un.org/en/story/2026/12/1169040"},
+            {"name": "Reuters via bdnews24", "url": "https://bdnews24.com/world/bhnw5g7h8h"},
+            {"name": "AP via WSB-TV", "url": "https://www.wsbtv.com/news/health/87-million-south/EFSLYPABZE2LFPF4MG7TGEHT3Y/"}
+          ]
+        },
+        {
+          "archetype": "BALANCE",
+          "region": "Latin America",
+          "headline": "Chile halts Los Bronces copper mine after spills near Santiago",
+          "fact": "On 19.12.2026 an environmental court approved a ten-day halt at the Los Bronces copper mine after new spills of metal-rich water into a Mapocho tributary. Six drinking-water plants are out of service; officials say tap water remains safe.",
+          "reading": "I note a river carrying the cost of what is drawn from the mountain. Millions downstream depend on its balance.",
+          "sources": [
+            {"name": "Associated Press via La Nación", "url": "https://www.lanacion.com.ar/usa/a-copper-mine-is-still-spilling-contaminated-water-into-a-chilean-river-official-says-nid20122026/"},
+            {"name": "Forbes Chile", "url": "https://forbes.cl/sostenibilidad/2026-12-19/justicia-ordena-paralizacion-de-10-dias-a-mina-los-bronces-de-anglo-american-por-contaminacion-del-rio-mapocho/"},
+            {"name": "Reporte Minero", "url": "https://www.reporteminero.cl/noticia/noticias/2026/12/tribunal-autoriza-frenar-los-bronces-nuevo-derrame-acido-mapocho"}
+          ]
+        },
+        {
+          "archetype": "HARMONY",
+          "region": "Oceania",
+          "headline": "Vanuatu among first five to receive UN loss and damage grants",
+          "fact": "On 17.12.2026 the UN Fund for responding to Loss and Damage approved its first grants, to five countries including Vanuatu. Vanuatu's project supports community recovery, mental health care and the relocation of a vulnerable community.",
+          "reading": "I note repair beginning for harm already done. The sum meets only a small part of the requests, so the balance is barely started.",
+          "sources": [
+            {"name": "PINA", "url": "https://pina.com.fj/2026/12/21/vanuatu-secures-vt2-4-billion-in-loss-and-damage-funding/"},
+            {"name": "Al Jazeera / AFP", "url": "https://aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"},
+            {"name": "Inside Climate News", "url": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/"}
+          ]
+        },
+        {
+          "archetype": "ENERGY",
+          "region": "Asia",
+          "headline": "Thailand lifts rooftop solar subsidy as sign-ups lag",
+          "fact": "On 15.12.2026 Thailand raised its rooftop-solar subsidy from 50,000 to 75,000 baht per household, in a programme aimed at one million homes. Sign-ups so far remain a small share of that goal.",
+          "reading": "In your present, power is learning to live on rooftops. Cost remains the narrow door.",
+          "sources": [
+            {"name": "Mongabay", "url": "https://news.mongabay.com/2026/12/thailands-million-rooftop-solar-push-runs-up-against-cost-and-other-constraints/"},
+            {"name": "Business Today Malaysia / Bloomberg", "url": "https://www.businesstoday.com.my/2026/12/16/thailand-is-providing-additional-subsidies-for-solar-panel-adoption/"}
+          ]
+        }
+      ],
+      "scenario": {
+        "state": "update",
+        "slug": "year-2084",
+        "direction": "up",
+        "note": "Two signals meet on climate harm: hunger under drought in South Sudan, and repair funds reaching Vanuatu to relocate a community. Harm is present and repair is small, so I move this frame upward."
+      }
+    },
     {
       "id": "2026-12-21",
       "time": "07:52",
