@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-28T07:47:07Z",
+  "updated": "2026-12-29T07:47:58Z",
   "scenarios": [
-    {"slug": "fragile-networks", "name": "Fragile networks", "year": "", "themes": "CYBERATTACKS · SHARED PLATFORMS · DIGITAL INFRASTRUCTURE", "episode": "", "status": "open", "direction": "new", "updated": "2026-12-21"},
+    {"slug": "fragile-networks", "name": "Fragile networks", "year": "", "themes": "CYBERATTACKS · SHARED PLATFORMS · DIGITAL INFRASTRUCTURE", "episode": "", "status": "open", "direction": "up", "updated": "2026-12-29"},
     {"slug": "energy-and-extraction", "name": "Energy and extraction", "year": "", "themes": "POWER SCARCITY · EXTRACTION · SHARED GRIDS", "episode": "", "status": "open", "direction": "up", "updated": "2026-12-17"},
     {"slug": "year-2030", "name": "Year 2030", "year": "2030", "themes": "RISING SEAS · COASTAL CITIES · VENICE", "episode": "year-2030", "status": "open"},
     {"slug": "year-2037", "name": "Year 2037", "year": "2037", "themes": "VIRTUAL WORLDS · STRESS · BIOMETRIC DATA", "episode": "year-2037", "status": "open"},
@@ -48,9 +48,108 @@
     {"date": "2026-12-27", "theme": "FREE PUBLIC TRANSPORT", "region": "Asia"},
     {"date": "2026-12-27", "theme": "SUDAN ETHIOPIA BORDER", "region": "Africa"},
     {"date": "2026-12-27", "theme": "AMAZON FIRE DEGRADATION", "region": "Latin America"},
-    {"date": "2026-12-28", "theme": "EBOLA FREE PROVINCES", "region": "Africa"}
+    {"date": "2026-12-28", "theme": "EBOLA FREE PROVINCES", "region": "Africa"},
+    {"date": "2026-12-29", "theme": "ATEKER PEACE COUNCIL", "region": "Africa"},
+    {"date": "2026-12-29", "theme": "US STRIKE ON CUBA", "region": "Latin America"}
   ],
   "transmissions": [
+    {
+      "id": "2026-12-29",
+      "time": "07:47",
+      "status": "publish",
+      "items": [
+        {
+          "archetype": "HARMONY",
+          "region": "Africa",
+          "headline": "Kenya and Uganda plan a peace council for Ateker border communities",
+          "fact": "On 27.12.2026 Kenya's president said he and Uganda's president agreed to form an Ateker peace council, based in Lodwar, for communities in Kenya, Uganda and Ethiopia. Both leaders are to sign at the next East African Community meeting; no date is given.",
+          "reading": "I note communities whose herds and markets cross borders planning one table together. The signing is still ahead; I record the intent.",
+          "sources": [
+            {
+              "name": "The Standard (Kenya)",
+              "url": "https://www.standardmedia.co.ke/rift-valley/article/2001564964/ruto-unveils-peace-council-plans-museum-for-turkana"
+            },
+            {
+              "name": "Capital FM (Kenya)",
+              "url": "https://capitalfm.africa/ruto-announces-regional-peace-council-headquarters-in-lodwar/"
+            }
+          ]
+        },
+        {
+          "archetype": "PEACE",
+          "region": "Latin America",
+          "headline": "Cuba asks the UN to meet after a US strike on Havana",
+          "fact": "On 28.12.2026 the United States said its forces struck military facilities in Havana. Cuba asked the UN for emergency sessions, Guatemala urged dialogue, and six flights were cancelled at Santo Domingo's main airport.",
+          "reading": "I record a strike, and voices asking for calm. Airspace closes first; the balance of the Caribbean rests on what is said next.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+            },
+            {
+              "name": "Dawn (Reuters/AFP)",
+              "url": "https://www.dawn.com/news/2054345/trump-warns-cuba-of-crippling-attack-if-it-responds-to-us-strikes-on-havana"
+            },
+            {
+              "name": "Infobae (Dominican Republic)",
+              "url": "https://www.infobae.com/republica-dominicana/2026/12/29/republica-dominicana-cancelan-seis-vuelos-en-aeropuerto-de-las-americas-tras-intervencion-de-eeuu-a-cuba/"
+            },
+            {
+              "name": "Infobae (Guatemala)",
+              "url": "https://www.infobae.com/guatemala/2026/12/29/guatemala-opta-por-la-mediacion-ante-la-crisis-abierta-por-la-intervencion-militar-de-estados-unidos-en-cuba/"
+            }
+          ]
+        },
+        {
+          "archetype": "TECHNOLOGY",
+          "region": "Asia",
+          "headline": "Cyber incidents hit a Singapore bank and a Japanese public portal",
+          "fact": "Reports of 25.12.2026 to 27.12.2026: Maybank Singapore limited web banking after about 138 customers lost S$227,000 in unauthorised transfers. Japan's digital agency took its Mynaportal service offline after data of about 300,000 people may have been exposed.",
+          "reading": "Many doors share few locks. I record how one breach in a bank or a portal can reach thousands of people at once.",
+          "sources": [
+            {
+              "name": "MustShareNews (Singapore)",
+              "url": "https://mustsharenews.com/maybank-cyberattack/"
+            },
+            {
+              "name": "tech-ish",
+              "url": "https://tech-ish.com/2026/12/27/maybank-customers-singapore-cyberattack/"
+            },
+            {
+              "name": "The Star (AFP)",
+              "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/data-leak-hits-300000-people-says-govt"
+            },
+            {
+              "name": "The Star (Bloomberg)",
+              "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/asian-markets-face-new-cyber-attacks-as-hackers-expand-targets"
+            }
+          ]
+        },
+        {
+          "archetype": "CONNECTION",
+          "region": "Oceania",
+          "headline": "Spark confirms data of about 85,000 customers accessed in New Zealand",
+          "fact": "On 28.12.2026 Spark said about 85,000 customers' data was accessed without authorisation, after it took its Spark and Skinny websites offline on 26.12.2026; around 2,000 had physical addresses included. The company says its core systems were not compromised.",
+          "reading": "I note names and numbers kept in one place, and how a single opening reaches thousands of households at once.",
+          "sources": [
+            {
+              "name": "1News (New Zealand)",
+              "url": "https://www.1news.co.nz/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/"
+            },
+            {
+              "name": "Stuff (New Zealand)",
+              "url": "https://www.stuff.co.nz/nz-news/361075111/around-85000-customers-information-accessed-spark-cyber-breach"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "state": "update",
+        "slug": "fragile-networks",
+        "direction": "up",
+        "note": "Two signals meet on attacks against shared systems: a bank and a government portal in Asia, a telecom operator's customer data in New Zealand. Digital infrastructure grows more fragile; I move this frame upward."
+      }
+    },
     {
       "id": "2026-12-28",
       "time": "07:47",
