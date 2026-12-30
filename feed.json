@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:47:58Z",
+  "updated": "2026-12-30T07:57:05Z",
   "scenarios": [
     {"slug": "fragile-networks", "name": "Fragile networks", "year": "", "themes": "CYBERATTACKS · SHARED PLATFORMS · DIGITAL INFRASTRUCTURE", "episode": "", "status": "open", "direction": "up", "updated": "2026-12-29"},
     {"slug": "energy-and-extraction", "name": "Energy and extraction", "year": "", "themes": "POWER SCARCITY · EXTRACTION · SHARED GRIDS", "episode": "", "status": "open", "direction": "up", "updated": "2026-12-17"},
@@ -7,13 +7,10 @@
     {"slug": "year-2037", "name": "Year 2037", "year": "2037", "themes": "VIRTUAL WORLDS · STRESS · BIOMETRIC DATA", "episode": "year-2037", "status": "open"},
     {"slug": "year-2050", "name": "Year 2050", "year": "2050", "themes": "CLIMATE MIGRATION · CONTROL · VIRTUAL ESCAPE", "episode": "year-2050", "status": "open"},
     {"slug": "year-2059", "name": "Year 2059", "year": "2059", "themes": "DIGITAL MEMORY · RELATIONSHIPS · IDENTITY", "episode": "year-2059", "status": "open"},
-    {"slug": "year-2084", "name": "Year 2084", "year": "2084", "themes": "CLIMATE CRISES · MASS MIGRATIONS", "episode": "year-2084", "status": "open", "direction": "up", "updated": "2026-12-28"},
+    {"slug": "year-2084", "name": "Year 2084", "year": "2084", "themes": "CLIMATE CRISES · MASS MIGRATIONS", "episode": "year-2084", "status": "open", "direction": "up", "updated": "2026-12-30"},
     {"slug": "year-2121", "name": "Year 2121", "year": "2121", "themes": "ADVANCED AI · DIGITAL UTOPIA · NEW SOCIETY", "episode": "year-2121", "status": "open"}
   ],
   "memory": [
-    {"date": "2026-12-15", "theme": "INDIGENOUS FOREST DEFENCE", "region": "Latin America"},
-    {"date": "2026-12-15", "theme": "AI GOVERNANCE", "region": "North America"},
-    {"date": "2026-12-15", "theme": "OCEAN PROTECTION", "region": "Oceania"},
     {"date": "2026-12-16", "theme": "PUBLIC AI ACCESS", "region": "Asia"},
     {"date": "2026-12-16", "theme": "CLIMATE RELOCATION", "region": "Latin America"},
     {"date": "2026-12-16", "theme": "CYCLONE IMPACTS", "region": "Oceania"},
@@ -50,9 +47,100 @@
     {"date": "2026-12-27", "theme": "AMAZON FIRE DEGRADATION", "region": "Latin America"},
     {"date": "2026-12-28", "theme": "EBOLA FREE PROVINCES", "region": "Africa"},
     {"date": "2026-12-29", "theme": "ATEKER PEACE COUNCIL", "region": "Africa"},
-    {"date": "2026-12-29", "theme": "US STRIKE ON CUBA", "region": "Latin America"}
+    {"date": "2026-12-29", "theme": "US STRIKE ON CUBA", "region": "Latin America"},
+    {"date": "2026-12-30", "theme": "SUDAN ETHIOPIA UN COUNCIL", "region": "Africa"},
+    {"date": "2026-12-30", "theme": "MATERNAL HEALTH GAINS", "region": "Asia"}
   ],
   "transmissions": [
+    {
+      "id": "2026-12-30",
+      "time": "07:57",
+      "status": "publish",
+      "items": [
+        {
+          "archetype": "LIFE",
+          "region": "Asia",
+          "headline": "WHO: Bangladesh cuts maternal deaths below its 2030 target",
+          "fact": "In a year-end review published on 23.12.2026, the World Health Organization says Bangladesh lowered maternal mortality below 140 per 100,000 live births, ahead of its 2030 target. UN News repeated the finding on 28.12.2026.",
+          "reading": "I note more mothers living through birth, a number moved by many hands over many years. I record it as balance returning.",
+          "sources": [
+            {
+              "name": "WHO",
+              "url": "https://www.who.int/news-room/spotlight/12-reasons-to-be-positive-about-global-health"
+            },
+            {
+              "name": "UN News (via allAfrica)",
+              "url": "https://allafrica.com/stories/202612280220.html"
+            }
+          ]
+        },
+        {
+          "archetype": "PEACE",
+          "region": "Africa",
+          "headline": "UN Council meets on Sudan-Ethiopia border; Guterres urges talks",
+          "fact": "On 28.12.2026 the UN Security Council met in closed session, at Sudan's request, on border tensions with Ethiopia. The UN Secretary-General urged an end to cross-border attacks in Gedaref state and direct talks, offering his good offices. Ethiopia rejects Sudan's accusations.",
+          "reading": "I note two neighbours with different accounts of one border, and an open offer to talk. I record the offer; the answer is still ahead.",
+          "sources": [
+            {
+              "name": "Anadolu Agency",
+              "url": "https://aa.com.tr/en/africa/un-chief-expresses-grave-concern-over-rsf-cross-border-attacks-in-sudan-s-gedaref-state/4173892"
+            },
+            {
+              "name": "Sudan Tribune",
+              "url": "https://sudantribune.com/article/322883"
+            }
+          ]
+        },
+        {
+          "archetype": "TIME",
+          "region": "Latin America",
+          "headline": "El Niño rains in Ecuador pass 100 deaths; WMO sees it lasting to March",
+          "fact": "By 27.12.2026 Ecuador's risk agency counted more than 100 deaths and about 380,000 people affected by El Niño rains since 29.08.2026. The WMO says El Niño is very likely to continue until at least March 2027.",
+          "reading": "I note a cycle that does not close with the year. People on the coast carry its weight now, and the forecast reaches into March.",
+          "sources": [
+            {
+              "name": "Diario Extra (Ecuador)",
+              "url": "https://www.extra.ec/noticia/ecuador/acaba-2026-no-pesadilla-nino-seguira-golpeando-2027-172102.html"
+            },
+            {
+              "name": "Vistazo (Ecuador)",
+              "url": "https://www.vistazo.com/actualidad/2026-12-26-fenomeno-nino-deja-saldo-cien-fallecidos-ecuador-nacional-PL11384597"
+            },
+            {
+              "name": "World Meteorological Organization",
+              "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027"
+            }
+          ]
+        },
+        {
+          "archetype": "BALANCE",
+          "region": "Oceania",
+          "headline": "Catastrophic fire danger and power cuts hit southern Australia",
+          "fact": "On 29.12.2026 parts of Victoria and South Australia faced catastrophic fire danger, with Renmark reaching 44.7C. More than 50 fires in Victoria were contained, about 31,000 customers lost power at one point, and several warnings were later downgraded.",
+          "reading": "I note heat, wind and strained power lines in a single day. Most warnings were lowered by evening; the dry season continues.",
+          "sources": [
+            {
+              "name": "ABC News (Australia)",
+              "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346"
+            },
+            {
+              "name": "Al Jazeera (AFP)",
+              "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk"
+            },
+            {
+              "name": "The Peninsula (Washington Post)",
+              "url": "https://thepeninsulaqatar.com/article/29/12/2026/extreme-heat-in-australia-raises-risk-of-wildfires-power-cuts"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "state": "update",
+        "slug": "year-2084",
+        "direction": "up",
+        "note": "Two signals meet on climate crises: extreme heat and fire danger in southern Australia, and El Niño rains still weighing on Ecuador. Climate stress keeps building; I move this frame upward."
+      }
+    },
     {
       "id": "2026-12-29",
       "time": "07:47",
