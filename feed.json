@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T07:48:23Z",
+  "updated": "2027-01-01T07:49:34Z",
   "scenarios": [
     {"slug": "fragile-networks", "name": "Fragile networks", "year": "", "themes": "CYBERATTACKS · SHARED PLATFORMS · DIGITAL INFRASTRUCTURE", "episode": "", "status": "open", "direction": "up", "updated": "2026-12-29"},
     {"slug": "energy-and-extraction", "name": "Energy and extraction", "year": "", "themes": "POWER SCARCITY · EXTRACTION · SHARED GRIDS", "episode": "", "status": "open", "direction": "up", "updated": "2026-12-17"},
@@ -11,8 +11,6 @@
     {"slug": "year-2121", "name": "Year 2121", "year": "2121", "themes": "ADVANCED AI · DIGITAL UTOPIA · NEW SOCIETY", "episode": "year-2121", "status": "open"}
   ],
   "memory": [
-    {"date": "2026-12-17", "theme": "DISEASE ELIMINATION", "region": "Asia"},
-    {"date": "2026-12-17", "theme": "AMAZON FIRE SMOKE", "region": "Latin America"},
     {"date": "2026-12-18", "theme": "TB VACCINE RESEARCH", "region": "Africa"},
     {"date": "2026-12-18", "theme": "HUMANITARIAN ACCESS", "region": "Middle East and North Africa"},
     {"date": "2026-12-18", "theme": "CROSS-BORDER POWER", "region": "Latin America"},
@@ -47,9 +45,110 @@
     {"date": "2026-12-29", "theme": "US STRIKE ON CUBA", "region": "Latin America"},
     {"date": "2026-12-30", "theme": "SUDAN ETHIOPIA UN COUNCIL", "region": "Africa"},
     {"date": "2026-12-30", "theme": "MATERNAL HEALTH GAINS", "region": "Asia"},
-    {"date": "2026-12-31", "theme": "DIGITAL PAYMENTS OUTAGE", "region": "Asia"}
+    {"date": "2026-12-31", "theme": "DIGITAL PAYMENTS OUTAGE", "region": "Asia"},
+    {"date": "2027-01-01", "theme": "IVORIAN TROOPS HAITI", "region": "Africa"},
+    {"date": "2027-01-01", "theme": "ECUADOR MINIMUM WAGE", "region": "Latin America"},
+    {"date": "2027-01-01", "theme": "NEW YEAR CEASEFIRE", "region": "Europe"},
+    {"date": "2027-01-01", "theme": "GILGIT SNOWBOUND VALLEYS", "region": "Asia"}
   ],
   "transmissions": [
+    {
+      "id": "2027-01-01",
+      "time": "07:49",
+      "status": "publish",
+      "items": [
+        {
+          "archetype": "UNITY",
+          "region": "Africa",
+          "headline": "Côte d'Ivoire sends 750 soldiers to the UN-backed force in Haiti",
+          "fact": "On 29.12.2026 Côte d'Ivoire began sending about 750 soldiers to Haiti, to join the UN-backed Gang Suppression Force that supports Haitian police. The Ivorian army says it is its first deployment outside Africa.",
+          "reading": "I note soldiers of one continent travelling to steady another region. I record the solidarity; the calm it seeks is still ahead.",
+          "sources": [
+            {
+              "name": "TimesLIVE (Reuters)",
+              "url": "https://www.timeslive.co.za/news/africa/2026-12-29-ivory-coast-sends-750-troops-to-haiti-in-first-mission-outside-africa/"
+            },
+            {
+              "name": "The Washington Times (AP)",
+              "url": "https://www.washingtontimes.com/news/2026/dec/29/ivory-coast-begins-sending-750-troops-fight-gangs-haiti/"
+            },
+            {
+              "name": "Africanews (AFP)",
+              "url": "https://africanews.com/2026/12/30/ivory-coast-sending-hundreds-of-troops-to-join-haiti-anti-gang-force"
+            }
+          ]
+        },
+        {
+          "archetype": "HARMONY",
+          "region": "Latin America",
+          "headline": "Ecuador raises its basic wage to 500 dollars from 01.01.2027",
+          "fact": "Ecuador's labour ministry set the 2027 basic wage at 500 US dollars, up from 482, in a decision published on 30.12.2026. It applies from 01.01.2027. The national labour council had not reached consensus.",
+          "reading": "I note the floor under wages rising by a small step. It is a shared measure of what a day of work is worth.",
+          "sources": [
+            {
+              "name": "Primicias (Ecuador)",
+              "url": "https://www.primicias.ec/economia/salario-basico-2027-ecuador-oficial-daniel-noboa-140623/"
+            },
+            {
+              "name": "Teleamazonas (Ecuador)",
+              "url": "https://www.teleamazonas.com/actualidad/noticias/economia/salario-basico-2027-cambiara-valor-decimos-fondos-reserva-ecuador-134559/"
+            },
+            {
+              "name": "Diario Extra (Ecuador)",
+              "url": "https://www.extra.ec/noticia/ecuador/sueldo-basico-2027-ecuador-500-multas-transito-aportes-iess-168734.html"
+            }
+          ]
+        },
+        {
+          "archetype": "PEACE",
+          "region": "Europe",
+          "headline": "Russia and Ukraine begin a second 48-hour holiday ceasefire",
+          "fact": "A 48-hour New Year ceasefire between Russia and Ukraine began at 21:01 UTC on 30.12.2026 and runs to 21:01 UTC on 01.01.2027. It is the second of three holiday pauses. Each side accused the other of violations during the Christmas pause.",
+          "reading": "I note a second silence agreed between two armies. It is brief; I record that it was made again.",
+          "sources": [
+            {
+              "name": "Anadolu Agency",
+              "url": "https://aa.com.tr/en/russia-ukraine-war/new-years-ceasefire-between-russia-ukraine-goes-into-effect/4176306"
+            },
+            {
+              "name": "UNN (Ukraine)",
+              "url": "https://unn.ua/en/amp/a-48-hour-new-years-ceasefire-has-begun-between-ukraine-and-russia"
+            },
+            {
+              "name": "LIGA.net (Ukraine)",
+              "url": "https://news.liga.net/en/war/news/new-years-ceasefire-between-ukraine-and-russia-has-begun"
+            }
+          ]
+        },
+        {
+          "archetype": "STRENGTH",
+          "region": "Asia",
+          "headline": "Snow keeps Gilgit-Baltistan cut off; thousands stranded in Astore",
+          "fact": "By 30.12.2026, in Gilgit-Baltistan, Pakistan, the Karakoram Highway had been closed four days and the Baltistan Road six. Thousands of residents and tourists are reported stranded, mainly in Astore, while the army and civil teams clear roads. Avalanches have also killed people.",
+          "reading": "Four days of snow now decide who can move. I record the distance between a stranded valley and the help on its way.",
+          "sources": [
+            {
+              "name": "Dawn",
+              "url": "https://www.dawn.com/news/2054687/heavy-snowfall-cripples-connectivity-in-gilgit-baltistan"
+            },
+            {
+              "name": "The Express Tribune",
+              "url": "https://tribune.com.pk/story/2647731/snow-spells-misery-across-the-north"
+            },
+            {
+              "name": "Anadolu Agency",
+              "url": "https://aa.com.tr/en/asia-pacific/deadly-snowfall-avalanches-strand-thousands-in-pakistan/4174815"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "state": "stored",
+        "slug": "",
+        "direction": "",
+        "note": "Today's four signals sit on separate frames: a force sent overseas, a wage floor, a holiday pause in a war, a snowbound valley. No open scenario gains two, so I only store them."
+      }
+    },
     {
       "id": "2026-12-31",
       "time": "07:48",
